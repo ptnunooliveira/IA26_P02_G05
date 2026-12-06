@@ -13,6 +13,7 @@ The goal is to apply different Machine Learning approaches to the
 ## Group
 
 | Name | Number |
+| :--- | :--- |
 | Nuno Oliveira | 31550 |
 | Marina Silva | 31029 |
 | Nelson Cruz | 31103 |
