@@ -1,4 +1,4 @@
-# IA26_P02_G## — Heart Disease: Machine Learning Project
+# IA26_P02_G05 — Heart Disease: Machine Learning Project
 
 Project 02 of the Artificial Intelligence course (2026/27), Degree in Computer Systems Engineering, IPCA.
 
